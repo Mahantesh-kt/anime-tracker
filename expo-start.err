@@ -1,0 +1,4 @@
+The following packages should be updated for best compatibility with the installed expo version:
+  @expo/vector-icons@14.1.0 - expected version: ~14.0.4
+  expo-asset@56.0.17 - expected version: ~11.0.5
+Your project may not work correctly until you install the expected versions of the packages.

@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Anime Tracker",
+    "slug": "anime-tracker",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "animetracker",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.mahan.animetracker",
+      "adaptiveIcon": {
+        "backgroundColor": "#101312"
+      }
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}

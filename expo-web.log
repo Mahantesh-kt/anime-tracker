@@ -1,0 +1,27 @@
+
+> anime-tracker@0.1.0 web
+> expo start --web --port 19006
+
+Starting project at D:\JavascriptMKT\animeTracker
+Starting Metro Bundler
+Waiting on http://localhost:19006
+Logs for your project will appear below.
+Web Bundled 3776ms node_modules\expo\AppEntry.js (275 modules)
+Web Bundled 88ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 32ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 29ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 25ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 25ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 1060ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 26ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 1805ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 91ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 659ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 68ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 28ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 35ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 912ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 66ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 86ms node_modules\expo\AppEntry.js (1 module)
+Web Bundled 36ms node_modules\expo\AppEntry.js (1 module)
+› Detected a change in babel.config.js. Restart the server to see the new results. You may need to clear the bundler cache with the --clear flag for your changes to take effect.
